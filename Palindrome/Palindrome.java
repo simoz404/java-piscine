@@ -5,6 +5,6 @@ public class Palindrome {
         for (int i = arr.length-1; i >= 0; i--) {
             rev += arr[i];
         }
-        return  rev.equals(s);
+        return  rev.equalsIgnoreCase(s);
     }
 }
