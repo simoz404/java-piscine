@@ -38,6 +38,7 @@ public class CleanExtract {
                 result += ".";
             }
         }
+        result = result.replace("  ", " ");
         return  result.trim();
     }
 }
