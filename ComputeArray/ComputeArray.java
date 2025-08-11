@@ -5,6 +5,8 @@ public class ComputeArray {
                 array[i] *= 5;
             } else if ((array[i]-1) % 3 == 0) {
                 array[i] += 7;
+            } else if (array[i] == 1) {
+                array[i] += 7;
             }
         }
         return  array;
