@@ -1,7 +1,7 @@
 public class Palindrome {
     public static boolean isPalindrome(String s) {
         if (s == null) {
-            return 
+            return false;
         }
         String rev = "";
         char[] arr = s.toCharArray();
