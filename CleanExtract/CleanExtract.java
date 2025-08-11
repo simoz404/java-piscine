@@ -2,6 +2,9 @@ import java.util.ArrayList;
 
 public class CleanExtract {
     public static String extract(String s) {
+        if (s.length() == 0) {
+            return  "";
+        }
         String[] arr = s.split("\\|");
         ArrayList<String> res = new ArrayList<>();
         for (String elem : arr) {
