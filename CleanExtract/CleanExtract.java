@@ -29,7 +29,7 @@ public class CleanExtract {
             res.add(sub.trim());
         }
         boolean is = false;
-        if (n != 0) {
+        if (n > 1) {
             is = true;
         }
         // return res.toString();
