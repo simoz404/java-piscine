@@ -5,10 +5,11 @@ public class CleanExtract {
         if (s.length() == 0) {
             return  "";
         }
+        int n=0;
         String[] arr = s.split("\\|");
         ArrayList<String> res = new ArrayList<>();
         for (String elem : arr) {
-            int n = 0;
+            n = 0;
             String sub = "";
             String sub2 = "";
             char[] word = elem.toCharArray();
@@ -27,6 +28,10 @@ public class CleanExtract {
             }
             res.add(sub.trim());
         }
+        boolean is = false;
+        if (n != 0) {
+            is = true;
+        }
         // return res.toString();
         String result = "";
         Object[] f = res.toArray();
@@ -35,7 +40,9 @@ public class CleanExtract {
             if (i < f.length-1) {
                 result += " ";
             } else {
+                if (is) {
                 result += ".";
+                }
             }
         }
         result = result.replace("  ", " ");
