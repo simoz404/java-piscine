@@ -22,7 +22,7 @@ public class CleanExtract {
                 }
                 sub2 += word[i];
                 if (i == word.length-1 && n == 0) {
-                    sub = sub2;
+                    sub = sub2.trim();
                 }
             }
             res.add(sub.trim());
