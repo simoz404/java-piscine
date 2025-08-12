@@ -12,7 +12,7 @@ public class Capitalize {
         String[] words = input.split(" ");
         for (int i = 0; i < words.length; i++) {
             if (!words[i].isEmpty()) {
-            capitalized += capitalizeFirstLetter(words[i].trim());
+            capitalized += capitalizeFirstLetter(words[i].trim().toLowerCase());
             if (i < words.length-1) {
                 capitalized += " ";
             }
