@@ -14,6 +14,6 @@ public class CatInFile {
         File file = new File(args[0]);
         file.createNewFile();
         String s = r.readLine();
-        Files.writeString(Paths.get(file.toString()), s+"\n", StandardOpenOption.APPEND);
+        Files.writeString(Paths.get(file.toString()), s, StandardOpenOption.APPEND);
     }
 }
