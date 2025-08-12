@@ -8,7 +8,17 @@ public class Capitalize {
             return;
         }
         String input = new String(Files.readAllBytes(Paths.get(args[0])));
-        String capitalized = capitalizeFirstLetter(input);
+        String capitalized = "";
+        String[] words = input.split(" ");
+        for (int i = 0; i < words.length; i++) {
+            if (!words[i].isEmpty()) {
+            capitalized += capitalizeFirstLetter(words[i].trim());
+            if (i < words.length-1) {
+                capitalized += " ";
+            }
+        }
+        }
+
         FileOutputStream out = new FileOutputStream(args[1]);
         byte[] bytes = capitalized.getBytes();
         out.write(bytes);
