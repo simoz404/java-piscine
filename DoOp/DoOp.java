@@ -24,6 +24,7 @@ public class DoOp {
                 return "Error";
             }
             result = num1 % num2; break;}
+            default: return "Error";
         }
         
         return String.valueOf(result);
