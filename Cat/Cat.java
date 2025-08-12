@@ -1,22 +1,15 @@
 import java.io.*;
-import java.util.Scanner;
 
 public class Cat {
     public static void cat(String[] args) throws IOException {
         if (args.length != 1) {
-                System.out.print("");
                 return;
         }
-       try {
-            File myObj = new File(args[0]);
-            Scanner myReader = new Scanner(myObj);
-            while (myReader.hasNextLine()) {
-                String data = myReader.nextLine();
-                System.out.println(data);
+       try (InputStream in = new FileInputStream(args[0])) {
+            int b;
+            while ((b = in.read()) != -1) {
+                System.out.write(b);
             }
-            myReader.close();
-       } catch (FileNotFoundException e) {
-                System.out.print("");
-       }
+        }
     }
 }
