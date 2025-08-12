@@ -7,7 +7,7 @@ import java.util.stream.Stream;
 
 public class FileSearch {
     public static String searchFile(String fileName) {
-        Path startPath = Paths.get("test");
+        Path startPath = Paths.get("documents");
         AtomicReference<String> pRef = new AtomicReference<>(null);
         try (Stream<Path> pathStream = Files.walk(startPath)) {
             pathStream.forEach(path -> {
