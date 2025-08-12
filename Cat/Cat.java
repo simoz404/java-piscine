@@ -1,24 +1,13 @@
 import java.io.*;
+import java.nio.file.Files;
+import java.nio.file.Paths;
 
 public class Cat {
     public static void cat(String[] args) throws IOException {
-        if (args.length != 1) {
-                return;
+        if (args.length < 1 ){ 
+            return; 
         }
-        BufferedReader reader;
-       try {
-   reader = new BufferedReader(new FileReader(args[0]));
-   String line = reader.readLine();
-
-   while (line != null) {
-    System.out.println(line);
-    // read next line
-    line = reader.readLine();
-   }
-
-   reader.close();
-  } catch (IOException e) {
-   e.printStackTrace();
-  }
+        byte[] content = Files.readAllBytes(Paths.get(args[0]));
+        System.out.write(content);
     }
 }
