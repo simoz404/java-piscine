@@ -10,11 +10,8 @@ public class CatInFile {
         }
         
         BufferedReader r = new BufferedReader(
-            new InputStreamReader(System.in));
+        new InputStreamReader(System.in));
         File file = new File(args[0]);
-        file.createNewFile();
-        String s = r.readLine();
-        Files.writeString(Paths.get(file.toString()), s, StandardOpenOption.APPEND);
-        // readAllBytes(Paths.get(args[0]));
+        Files.writeString(Paths.get(file.toString()), s+"\n", StandardOpenOption.APPEND);
     }
 }
