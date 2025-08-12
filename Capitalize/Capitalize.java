@@ -1,0 +1,23 @@
+import java.io.*;
+import java.nio.file.Files;
+import java.nio.file.Paths;
+
+public class Capitalize {
+    public static void capitalize(String[] args) throws IOException {
+        if (args.length < 2) {
+            return;
+        }
+        String input = new String(Files.readAllBytes(Paths.get(args[0])));
+        String capitalized = capitalizeFirstLetter(input);
+        FileOutputStream out = new FileOutputStream(args[1]);
+        byte[] bytes = capitalized.getBytes();
+        out.write(bytes);
+    }
+
+    public static String capitalizeFirstLetter(String str) {
+        if (str == null || str.isEmpty()) {
+            return str;
+        }
+        return Character.toUpperCase(str.charAt(0)) + str.substring(1);
+    }
+}
