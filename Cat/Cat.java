@@ -4,7 +4,7 @@ import java.util.Scanner;
 public class Cat {
     public static void cat(String[] args) throws IOException {
         if (args.length != 1) {
-                System.out.println("");
+                System.out.print("");
                 return;
         }
        try {
@@ -16,7 +16,7 @@ public class Cat {
             }
             myReader.close();
        } catch (FileNotFoundException e) {
-                System.out.println("");
+                System.out.print("");
        }
     }
 }
