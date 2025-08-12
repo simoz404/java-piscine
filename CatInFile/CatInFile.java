@@ -5,12 +5,11 @@ public class CatInFile {
         if (args.length < 1) {
             return;
         }
-        
-        try (InputStream in = System.in;
-             FileOutputStream out = new FileOutputStream(args[0])) {
-            int b;
-            while ((b = in.read()) != -1) {
-                out.write(b);
+
+        try (InputStream in = System.in; FileOutputStream out = new FileOutputStream(args[0])) {
+            int bytes;
+            while ((bytes = in.read()) != -1) {
+                out.write(bytes);
             }
         }
     }
