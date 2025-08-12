@@ -8,11 +8,13 @@ public class CatInFile {
         if (args.length < 1 ){ 
             return; 
         }
-         BufferedReader r = new BufferedReader(
+        
+        BufferedReader r = new BufferedReader(
             new InputStreamReader(System.in));
-
+        File file = new File(args[0]);
+        file.createNewFile();
         String s = r.readLine();
-        Files.writeString(Paths.get(args[0]), s, StandardOpenOption.APPEND);
+        Files.writeString(Paths.get(file.toString()), s, StandardOpenOption.APPEND);
         // readAllBytes(Paths.get(args[0]));
     }
 }
