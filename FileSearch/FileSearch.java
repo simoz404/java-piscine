@@ -12,8 +12,8 @@ public class FileSearch {
                 return pathStream.toString();
             }
         } catch (IOException e) {
-            return "";
+            return null;
         }
-        return "";
+        return null;
     }
 }
