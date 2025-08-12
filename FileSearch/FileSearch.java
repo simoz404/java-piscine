@@ -6,7 +6,7 @@ import java.util.stream.Stream;
 
 public class FileSearch {
     public static String searchFile(String fileName) {
-        Path startPath = Paths.get("test");
+        Path startPath = Paths.get("document");
         try (Stream<Path> pathStream = Files.walk(startPath)) {
             if (pathStream.toString().contains(fileName)) {
                 return pathStream.toString();
