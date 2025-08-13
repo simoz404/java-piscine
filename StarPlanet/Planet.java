@@ -22,15 +22,11 @@ public class Planet extends CelestialObject {
 
         Planet that = Planet.class.cast(c);
 
-        return this.name == that.name
-            && this.x == that.x
-            && this.y == that.y
-            && this.z == that.z
-            && this.centerStar == that.centerStar;
+        return this.equals(c);
     }
 
     public int hashCode() {
-        return Objects.hash(this.name, this.x, this.y, this.z, this.centerStar);
+        return Objects.hash(centerStar);
     }
 
     public String toString() {
