@@ -20,6 +20,13 @@ public class Star extends CelestialObject {
         magnitude = m;
     }
 
+    public boolean equals(Star c) {
+        if (c == null || c.name.length() != name.length() || !c.name.contains(name) || c.x != x || c.y != y | c.z != z || c.magnitude != magnitude) {
+            return false;
+        }
+        return true;
+    }
+
     public String toString() {
         return String.format("%s shines at the %.3f magnitude", name, x, y, z);
     }
