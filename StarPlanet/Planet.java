@@ -26,8 +26,8 @@ public class Planet extends CelestialObject {
         if (obj == this) {
             return true;
         }
-        Planet c = (Planet) obj;
-        if (c == null) {
+        Planet that = Planet.class.cast(obj);
+        if (that == null) {
             return false;
         }
         if (obj == null || getClass() != obj.getClass()) {
@@ -36,10 +36,11 @@ public class Planet extends CelestialObject {
         // if (!super.equals(c.centerStar)) return false;
 
         return Objects.equals(this.centerStar, c.centerStar) &&
-                this.x == c.x &&
-                this.y == c.y &&
-                this.z == c.z &&
-                this.name.equals(c.name);
+                this.x == that.x &&
+                this.y == that.y &&
+                this.z == that.z &&
+                this.centerStar == that.centerStar &&
+                this.name.equals(that.name);
     }
 
     @Override
