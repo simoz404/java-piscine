@@ -52,14 +52,13 @@ public class CelestialObject {
     public  String toString() {
         return String.format("%s is positioned at (%.3f, %.3f, %.3f)", name, x, y, z);
     }
-    
-        public boolean equals(Object plt) {
-        CelestialObject planet = (CelestialObject) plt;
-        if (this != null && planet != null && this.name.equals(planet.name) && this.x == planet.x && this.y == planet.y
-                && this.z == planet.z) {
-            return true;
+    public boolean equals(CelestialObject c) {
+        if (this == null || c == null) return false; 
+        if (this.getClass() != c.getClass()) return false;
+        if (c == null || c.name.length() != name.length() || !c.name.contains(name) || c.x != x || c.y != y | c.z != z) {
+            return false;
         }
-        return false;
+        return true;
     }
 
     public int hashCode() {
