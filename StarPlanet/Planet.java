@@ -33,7 +33,8 @@ public class Planet extends CelestialObject {
 
     @Override
     public int hashCode() {
-        return Objects.hash(this.x, this.y, this.z, this.name, centerStar);
+        // System.out.println("test");
+        return Objects.hash(x, y, z, name, centerStar);
     }
 
     public String toString() {
