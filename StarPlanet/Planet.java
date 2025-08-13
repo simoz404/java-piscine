@@ -17,11 +17,8 @@ public class Planet extends CelestialObject {
         centerStar = c;
     }
 
-    public boolean equals(Object c) {
+    public boolean equals(Planet c) {
         if(c==null || !(c instanceof Planet)) return false;
-
-        Planet that = Planet.class.cast(c);
-
         return this.equals(c);
     }
 
