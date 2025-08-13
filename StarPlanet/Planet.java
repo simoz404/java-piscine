@@ -3,6 +3,7 @@ import java.util.Objects;
 public class Planet extends CelestialObject {
     private Star centerStar;
     public Planet() {
+        super();
         centerStar = new Star();
     }
     public Planet(String n, double x, double y, double z, Star c) {
@@ -17,13 +18,22 @@ public class Planet extends CelestialObject {
         centerStar = c;
     }
 
-    public boolean equals(Planet c) {        
+    public boolean equals(Planet c) {
+        if (c == null) {
+            return false;
+        }   
         if (!super.equals(c.centerStar)) return false;
-        return this.centerStar == c.centerStar;
+
+        return this.centerStar == c.centerStar &&
+                this.x == c.x &&
+                this.y == c.y &&
+                this.z == c.z &&
+                this.name.equals(c.name);
     }
 
+    @Override
     public int hashCode() {
-        return Objects.hash(this.x, this.y, this.z, this.name, this.centerStar);
+        return Objects.hash(this.x, this.y, this.z, this.name, centerStar);
     }
 
     public String toString() {
