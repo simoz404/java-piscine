@@ -49,7 +49,7 @@ public class CelestialObject {
         return getDistanceBetween(c1, c2)*KM_IN_ONE_AU;
     }
 
-    public String toString() {
+    public  String toString() {
         return String.format("%s is positioned at (%.3f, %.3f, %.3f)", name, x, y, z);
     }
     public boolean equals(CelestialObject c) {

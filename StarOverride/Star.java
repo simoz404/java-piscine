@@ -7,10 +7,7 @@ public class Star extends CelestialObject {
 
     }
     public Star(String n, double x1, double y1, double z1, double m) {
-        name = n;
-        x = x1;
-        y = y1;
-        z = z1;
+        super(n,x1,y1,z1);
         magnitude = m;
     }
     public double  getMagnitude() {
