@@ -23,7 +23,7 @@ public class Planet extends CelestialObject {
     }
 
     public int hashCode() {
-        return Objects.hash(centerStar);
+        return Objects.hash(this.x, this.y, this.z, this.name, this.centerStar);
     }
 
     public String toString() {
