@@ -17,9 +17,9 @@ public class Planet extends CelestialObject {
         centerStar = c;
     }
 
-    public boolean equals(Planet c) {
-        if(c==null || !(c instanceof Planet)) return false;
-        return this.equals(c);
+    public boolean equals(Planet c) {        
+        if (!super.equals(c)) return false;
+        return centerStar == c.getCenterStar();
     }
 
     public int hashCode() {
