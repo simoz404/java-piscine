@@ -29,6 +29,7 @@ public class Planet extends CelestialObject {
                 this.x == c.x &&
                 this.y == c.y &&
                 this.z == c.z &&
+                this.centerStar != c.centerStar &&
                 this.name.equals(c.name);
     }
 
