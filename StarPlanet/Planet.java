@@ -18,7 +18,8 @@ public class Planet extends CelestialObject {
         centerStar = c;
     }
 
-    public boolean equals(Planet c) {
+    public boolean equals(Object obj) {
+        Planet c = (Planet) obj;
         if (c == null) {
             return false;
         }   
