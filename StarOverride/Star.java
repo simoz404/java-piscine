@@ -23,8 +23,6 @@ public class Star extends CelestialObject {
             return false;
         }
 
-        if ( getClass() != c.getClass()) return false;
-
         CelestialObject co = new CelestialObject(c.name,c.x,c.y,c.z);
         
         if (super.equals(co) && c.magnitude == magnitude) {
