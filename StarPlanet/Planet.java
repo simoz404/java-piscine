@@ -18,6 +18,9 @@ public class Planet extends CelestialObject {
     }
 
     public boolean equals(Planet c) {
+        if (c != this) {
+            return false;
+        }
         if (!super.equals(c)) return false;
         if (!super.equals(this.centerStar)) return false;
 
