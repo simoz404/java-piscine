@@ -26,13 +26,12 @@ public class Planet extends CelestialObject {
         if (c == null) {
             return false;
         }   
-        if (!super.equals(c.centerStar)) return false;
+        // if (!super.equals(c.centerStar)) return false;
 
         return Objects.equals(this.centerStar, c.centerStar) &&
                 this.x == c.x &&
                 this.y == c.y &&
                 this.z == c.z &&
-                c.centerStar.equals(this.centerStar) &&
                 this.name.equals(c.name);
     }
 
