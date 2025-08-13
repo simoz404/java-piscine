@@ -53,7 +53,7 @@ public class CelestialObject {
         return String.format("%s is positioned at (%s, %s, %s)", name, x, y, z);
     }
     public boolean equals(CelestialObject c) {
-        if (name == null || c.name.length() != name.length() || !c.name.contains(name) || c.x != x || c.y != y | c.z != z) {
+        if (c == null || c.name.length() != name.length() || !c.name.contains(name) || c.x != x || c.y != y | c.z != z) {
             return false;
         }
         return true;
