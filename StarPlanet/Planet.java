@@ -19,6 +19,9 @@ public class Planet extends CelestialObject {
     }
 
     public boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
         Planet c = (Planet) obj;
         if (c == null) {
             return false;
