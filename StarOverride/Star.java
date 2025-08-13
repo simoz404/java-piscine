@@ -17,11 +17,16 @@ public class Star extends CelestialObject {
         magnitude = m;
     }
 
+
     public boolean equals(Star c) {
         if (c == null) {
             return false;
         }
+
+        if ( getClass() != c.getClass()) return false;
+
         CelestialObject co = new CelestialObject(c.name,c.x,c.y,c.z);
+        
         if (super.equals(co) && c.magnitude == magnitude) {
             return true;
         }
