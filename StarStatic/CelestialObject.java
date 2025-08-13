@@ -40,7 +40,7 @@ public class CelestialObject {
     }
 
     public static double getDistanceBetween(CelestialObject c1, CelestialObject c2) {
-        return Math.sqrt(Math.pow((c1.x - c2.x), 2) + Math.pow((c1.y - c1.y), 2) + Math.pow((c1.z - c2.z), 2));
+        return Math.sqrt(Math.pow((c1.x - c2.x), 2) + Math.pow((c1.y - c2.y), 2) + Math.pow((c1.z - c2.z), 2));
     }
 
     public static double  getDistanceBetweenInKm(CelestialObject c1, CelestialObject c2) {
