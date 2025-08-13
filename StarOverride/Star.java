@@ -22,7 +22,11 @@ public class Star extends CelestialObject {
             return false;
         }
         CelestialObject co = new CelestialObject(c.name,c.x,c.y,c.z);
-        return  (super.equals(co) || c.magnitude == magnitude);
+        if (super.equals(co) && c.magnitude == magnitude) {
+            return true;
+        }
+
+        return  false;
     }
 
     public int hashCode() {
