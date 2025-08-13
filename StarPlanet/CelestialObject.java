@@ -55,7 +55,7 @@ public class CelestialObject {
     
         public boolean equals(Object plt) {
         CelestialObject planet = (CelestialObject) plt;
-        if (this != null && planet != null && this.name == planet.name && this.x == planet.x && this.y == planet.y
+        if (this != null && planet != null && this.name.equals(planet.name) && this.x == planet.x && this.y == planet.y
                 && this.z == planet.z) {
             return true;
         }
