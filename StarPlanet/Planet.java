@@ -17,14 +17,16 @@ public class Planet extends CelestialObject {
         centerStar = c;
     }
 
-    public boolean equals(Planet c) {
-        if (c != this) {
-            return false;
-        }
-        if (!super.equals(c)) return false;
-        if (!super.equals(this.centerStar)) return false;
+    public boolean equals(Object c) {
+        if(c==null || !(c instanceof Planet)) return false;
 
-        return this.centerStar == c.centerStar;
+        Planet that = Planet.class.cast(c);
+
+        return this.name == that.name
+            && this.x == that.x
+            && this.y == that.y
+            && this.z == that.z
+            && this.centerStar == that.centerStar;
     }
 
     public int hashCode() {
@@ -36,3 +38,18 @@ public class Planet extends CelestialObject {
     }
 }
 
+    // public boolean equals(Object obj) {
+    //     if(obj==null || !(obj instanceof Planet)) return false;
+
+    //     Planet that = Planet.class.cast(obj);
+
+    //     return this.name == that.name
+    //         && this.x == that.x
+    //         && this.y == that.y
+    //         && this.z == that.z
+    //         && this.centerStar == that.centerStar;
+    // }
+
+    // public int hashCode() {
+    //     return Objects.hash(this.name, this.x, this.y, this.z, this.centerStar);
+    // }
