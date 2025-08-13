@@ -25,7 +25,10 @@ public class Planet extends CelestialObject {
         Planet c = (Planet) obj;
         if (c == null) {
             return false;
-        }   
+        }
+        if (obj == null || getClass() != obj.getClass()) {
+            return false;
+        }
         // if (!super.equals(c.centerStar)) return false;
 
         return Objects.equals(this.centerStar, c.centerStar) &&
