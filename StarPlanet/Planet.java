@@ -22,25 +22,15 @@ public class Planet extends CelestialObject {
         centerStar = c;
     }
 
-    public boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        Planet that = Planet.class.cast(obj);
-        if (that == null) {
+    public boolean equals(Planet object) {
+        if (object == null || !(object instanceof Planet))
             return false;
-        }
-        if (obj == null || getClass() != obj.getClass()) {
-            return false;
-        }
-        // if (!super.equals(c.centerStar)) return false;
 
-        return Objects.equals(this.centerStar, that.centerStar) &&
-                this.x == that.x &&
-                this.y == that.y &&
-                this.z == that.z &&
-                this.centerStar == that.centerStar &&
-                this.name.equals(that.name);
+        return this.getX() == object.getX() &&
+                this.getY() == object.getY() &&
+                this.getZ() == object.getZ() &&
+                this.getName().equals(object.getName()) &&
+                Objects.equals(this.centerStar, object.centerStar);
     }
 
     @Override
