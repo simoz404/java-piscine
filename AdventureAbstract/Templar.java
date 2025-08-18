@@ -3,7 +3,7 @@ public class Templar extends Character implements Healer, Tank {
     private final int shield;
     public Templar(String nm, int maxh, int healc, int sh) {
         super(nm, maxh);
-        healCapjacity = healc;
+        healCapacity = healc;
         shield = sh;
     }
 
