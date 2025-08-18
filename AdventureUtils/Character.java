@@ -5,7 +5,7 @@ public class Character {
     private  final int maxHealth;
     private  int currentHealth;
     private  final String name;
-    private static final  String f = "------------------------------------------ ";
+    private static final  String f = "------------------------------------------";
 
     private static  List<Character> allCharacters = new ArrayList<>();
 
