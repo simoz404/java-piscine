@@ -1,0 +1,37 @@
+public class Templar extends Character implements Healer, Tank {
+    private final int healCapacity;
+    private final int shield;
+    public Templar(String nm, int maxh, int healc, int sh) {
+        super(nm, maxh);
+        healCapacity = healc;
+        shield = sh;
+    }
+
+    @Override
+    public int getHealCapacity() {
+        return healCapacity;
+    }
+
+    @Override
+    public void heal(Character c) {
+        if (c.getCurrentHealth()+healCapacity <= c.getMaxHealth()) {
+            int last = c.getCurrentHealth() + healCapacity;
+            c.setCurrentHealth(last);
+        } else {
+        c.setCurrentHealth(c.getMaxHealth());
+        }
+    }
+
+    @Override
+    public int getShield() {
+        return shield;
+    }
+
+    public String toString() {
+        if (super.getCurrentHealth() == 0) {
+        return String.format("%s has been beaten, even with its %d shield. So bad, it could heal <%d HP.", super.getName(),shield, healCapacity);
+        }
+        return String.format("%s is a strong Templar with %d HP. It can heal %d HP and has a shield of %d.", super.getName(), super.getCurrentHealth(), healCapacity, shield);
+        
+    }
+}
