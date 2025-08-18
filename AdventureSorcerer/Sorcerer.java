@@ -1,5 +1,5 @@
 public class Sorcerer extends Character implements Healer{
-    private int healCapacity;
+    private final int healCapacity;
     public Sorcerer(String nm, int maxh, int healc) {
         super(nm, maxh);
         healCapacity = healc;
@@ -9,17 +9,17 @@ public class Sorcerer extends Character implements Healer{
     }
     public void heal(Character c) {
         if (c.getCurrentHealth()+healCapacity <= c.getMaxHealth()) {
-            c.setCurrentHealth(c.getCurrentHealth() + healCapacity);
-            
+            int last = c.getCurrentHealth() + healCapacity;
+            c.setCurrentHealth(last);
         }
     }
 
     @Override
     public String toString() {
         if (super.getCurrentHealth() == 0) {
-            return String.format("%s is a dead sorcerer. So bad, it could heal %d HP.", super.getName(), super.getCurrentHealth(), healCapacity);
-        }
         return String.format("%s is a dead sorcerer. So bad, it could heal %d HP.", super.getName(), healCapacity);
+        }
+        return String.format("%s is a sorcerer with %d HP. It can heal %d HP.", super.getName(), super.getCurrentHealth(), healCapacity);
         
     }
 }
