@@ -58,7 +58,7 @@ public class Character {
         } else {
             res += "Nobody's fighting right now !\n";
         }
-        return res + f;
+        return res + f +"\n";
     }
 
     public static Character fight(Character c1, Character c2) {
