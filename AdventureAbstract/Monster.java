@@ -9,9 +9,9 @@ public class Monster extends Character {
     }
 
     @Override
-    public void  takeDamage(int damage) {
-        if (getCurrentHealth()-damage >= 0) {
-            setCurrentHealth(getCurrentHealth()-(damage*0.8));
+    public void takeDamage(int damage) {
+        if (getCurrentHealth() - damage >= 0) {
+            setCurrentHealth(getCurrentHealth() - (int) Math.floor(damage * 0.8));
         } else {
             setCurrentHealth(0);
         }
