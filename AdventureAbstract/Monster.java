@@ -10,18 +10,18 @@ public class Monster extends Character {
 
     @Override
     public void  takeDamage(int damage) {
-        if (super.getCurrentHealth()-damage >= 0) {
-            super.setCurrentHealth(super.getCurrentHealth()-(damage*0.8));
+        if (getCurrentHealth()-damage >= 0) {
+            setCurrentHealth(getCurrentHealth()-(damage*0.8));
         } else {
-            super.setCurrentHealth(0);
+            setCurrentHealth(0);
         }
     }
 
     @Override
     public String toString() {
-        if (super.getCurrentHealth() != 0) {
-            return String.format("%s is a monster with %d HP", super.getName(), super.getCurrentHealth());
+        if (getCurrentHealth() != 0) {
+            return String.format("%s is a monster with %d HP", getName(), getCurrentHealth());
         }
-        return String.format("%s is a monster and is dead", super.getName());
+        return String.format("%s is a monster and is dead", getName());
     }
 }
