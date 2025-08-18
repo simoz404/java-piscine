@@ -50,15 +50,15 @@ public class Character {
 
     public static String printStatus() {
         String res = f + "\n";
-        if (allCharacters != null) {
+        if (allCharacters.size() != 0) {
             res += "Characters currently fighting : \n";
             for (Character elem : allCharacters) {
                 res += String.format(" - %s\n", elem.toString());
             }
         } else {
-            res += "Nobody's fighting right now !";
+            res += "Nobody's fighting right now !\n";
         }
-        return res + f + "\n";
+        return res + f;
     }
 
     public static Character fight(Character c1, Character c2) {
