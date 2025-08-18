@@ -48,18 +48,20 @@ public class Character {
         c.takeDamage(9);
     }
 
-    public static String printStatus() {
-        String res = f + "\n";
-        if (!allCharacters.isEmpty()) {
-            res += "Characters currently fighting : \n";
-            for (Character elem : allCharacters) {
-                res += String.format(" - %s", elem.toString());
-            }
-        } else {
-            res += "Nobody's fighting right now !\n";
+    
+public static String printStatus() {
+    String res = f + "\n";
+    if (!allCharacters.isEmpty()) {
+        res += "Characters currently fighting :\n";
+        for (Character elem : allCharacters) {
+            res += String.format(" - %s\n", elem.toString());
         }
-        return res + f +"\n";
+    } else {
+        res += "Nobody's fighting right now !\n";
     }
+    res += f + "\n";
+    return res;
+}
 
     public static Character fight(Character c1, Character c2) {
         while (c1.currentHealth != 0 && c2.currentHealth != 0) {
