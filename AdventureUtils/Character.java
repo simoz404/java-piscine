@@ -58,6 +58,7 @@ public class Character {
         } else {
             res += "Nobody's fighting right now !\n";
         }
+        System.out.println(res);
         return res + f +"\n";
     }
 
