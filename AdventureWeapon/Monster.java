@@ -5,7 +5,7 @@ public class Monster extends Character {
 
     @Override
     public void attack(Character c) {
-        if (c.getWeapon().getName().isEmpty()) {
+        if (c.getWeapon() != null) {
             c.takeDamage(c.getWeapon().getDamge());
         } else {
             c.takeDamage(7);

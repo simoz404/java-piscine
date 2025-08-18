@@ -30,7 +30,7 @@ public class Templar extends Character implements Healer, Tank {
     @Override
     public void attack(Character c) {
         heal(this);
-        if (c.getWeapon().getName().isEmpty()) {
+        if (c.getWeapon() != null) {
             c.takeDamage(c.getWeapon().getDamge());
         } else {
             c.takeDamage(6);
