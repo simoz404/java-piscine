@@ -24,7 +24,7 @@ public abstract class Character {
         return currentHealth;
     }
 
-    public void setCurrentHealth(int currentH) {
+    protected void setCurrentHealth(int currentH) {
         currentHealth = currentH;
     }
 
