@@ -11,6 +11,8 @@ public class Sorcerer extends Character implements Healer{
         if (c.getCurrentHealth()+healCapacity <= c.getMaxHealth()) {
             int last = c.getCurrentHealth() + healCapacity;
             c.setCurrentHealth(last);
+        } else {
+        c.setCurrentHealth(c.getMaxHealth());
         }
     }
 
