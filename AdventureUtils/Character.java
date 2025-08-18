@@ -7,7 +7,7 @@ public class Character {
     private  final String name;
     private static final  String f = "------------------------------------------";
 
-    private static  List<Character> allCharacters = new ArrayList<>();
+    private static  final List<Character> allCharacters = new ArrayList<>();
 
     public Character(String name1, int maxh) {
         name = name1;
@@ -64,6 +64,9 @@ public class Character {
     public static Character fight(Character c1, Character c2) {
         while (c1.currentHealth != 0 && c2.currentHealth != 0) {
             c1.attack(c2);
+            if (c2.currentHealth == 0) {
+                break;
+            }
             c2.attack(c1);
         }
         if (c2.currentHealth == 0) {
