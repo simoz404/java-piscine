@@ -7,7 +7,7 @@ public class Character {
     private  final String name;
     private static final  String f = "------------------------------------------";
 
-    private static  final List<Character> allCharacters = new ArrayList<>();
+    private static  List<Character> allCharacters = new ArrayList<>();
 
     public Character(String name1, int maxh) {
         name = name1;
