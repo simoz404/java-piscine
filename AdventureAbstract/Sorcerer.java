@@ -18,16 +18,16 @@ public class Sorcerer extends Character implements Healer{
 
     @Override
     public void attack(Character c) {
-        heal(c);
+        heal(this);
         c.takeDamage(10);
     }
 
     @Override
-    public void  takeDamage(int damage) {
+    public void takeDamage(int damage) {
         if (super.getCurrentHealth()-damage >= 0) {
-            super.setCurrentHealth(super.getCurrentHealth()-damage);
+            setCurrentHealth(getCurrentHealth()-damage);
         } else {
-            super.setCurrentHealth(0);
+            setCurrentHealth(0);
         }
     }
 

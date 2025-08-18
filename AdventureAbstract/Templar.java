@@ -29,14 +29,19 @@ public class Templar extends Character implements Healer, Tank {
 
     @Override
     public void attack(Character c) {
-        heal(c);
+        heal(this);
         c.takeDamage(6);
     }
 
     @Override
-    public void  takeDamage(int damage) {
-        if (super.getCurrentHealth()-damage-shield >= 0) {
-            super.setCurrentHealth(super.getCurrentHealth()-damage);
+    public void takeDamage(int damage) {
+        int actualDamage = damage - shield;
+        if (actualDamage < 0) {
+            actualDamage = 0;  
+        }
+        
+        if (super.getCurrentHealth() - actualDamage >= 0) {
+            super.setCurrentHealth(super.getCurrentHealth() - actualDamage);
         } else {
             super.setCurrentHealth(0);
         }
