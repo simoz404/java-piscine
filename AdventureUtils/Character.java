@@ -31,9 +31,9 @@ public class Character {
     @Override
     public String toString() {
         if (currentHealth == 0) {
-            return String.format("%s : KO", name);
+            return String.format("%s : KO\n", name);
         }
-        return  String.format("%s : %d/%d", name, currentHealth, maxHealth);
+        return  String.format("%s : %d/%d\n", name, currentHealth, maxHealth);
     }
 
     public void  takeDamage(int damage) {
@@ -53,12 +53,11 @@ public class Character {
         if (!allCharacters.isEmpty()) {
             res += "Characters currently fighting : \n";
             for (Character elem : allCharacters) {
-                res += String.format(" - %s\n", elem.toString());
+                res += String.format(" - %s", elem.toString());
             }
         } else {
             res += "Nobody's fighting right now !\n";
         }
-        System.out.println(res);
         return res + f +"\n";
     }
 
