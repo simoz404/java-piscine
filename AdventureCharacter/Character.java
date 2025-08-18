@@ -32,10 +32,12 @@ public class Character {
     public void  takeDamage(int damage) {
         if (currentHealth-damage >= 0) {
             currentHealth -= damage;
+        } else {
+            currentHealth = 0;
         }
     }
     
     public void attack(Character c) {
-        takeDamage(9);
+        c.takeDamage(9);
     }
 }
