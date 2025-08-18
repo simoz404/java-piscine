@@ -50,7 +50,7 @@ public class Character {
 
     public static String printStatus() {
         String res = f + "\n";
-        if (allCharacters.size() != 0) {
+        if (!allCharacters.isEmpty()) {
             res += "Characters currently fighting : \n";
             for (Character elem : allCharacters) {
                 res += String.format(" - %s\n", elem.toString());
