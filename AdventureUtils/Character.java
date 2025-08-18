@@ -5,7 +5,7 @@ public class Character {
     private  final int maxHealth;
     private  int currentHealth;
     private  final String name;
-    private static final  String f = "------------------------------------------";
+    private static final  String f = "------------------------------------------ ";
 
     private static  List<Character> allCharacters = new ArrayList<>();
 
@@ -58,7 +58,7 @@ public class Character {
         } else {
             res += "Nobody's fighting right now !\n";
         }
-        return res + f;
+        return res + f + "\n";
     }
 
     public static Character fight(Character c1, Character c2) {
