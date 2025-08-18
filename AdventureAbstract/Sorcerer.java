@@ -17,6 +17,21 @@ public class Sorcerer extends Character implements Healer{
     }
 
     @Override
+    public void attack(Character c) {
+        heal(c);
+        c.takeDamage(10);
+    }
+
+    @Override
+    public void  takeDamage(int damage) {
+        if (super.getCurrentHealth()-damage >= 0) {
+            super.setCurrentHealth(super.getCurrentHealth()-damage);
+        } else {
+            super.setCurrentHealth(0);
+        }
+    }
+
+    @Override
     public String toString() {
         if (super.getCurrentHealth() == 0) {
         return String.format("%s is a dead sorcerer. So bad, it could heal %d HP.", super.getName(), healCapacity);

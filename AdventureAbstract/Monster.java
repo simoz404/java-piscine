@@ -11,7 +11,7 @@ public class Monster extends Character {
     @Override
     public void  takeDamage(int damage) {
         if (super.getCurrentHealth()-damage >= 0) {
-            super.setCurrentHealth(super.getCurrentHealth()-damage);
+            super.setCurrentHealth(super.getCurrentHealth()-(damage*0.8));
         } else {
             super.setCurrentHealth(0);
         }
