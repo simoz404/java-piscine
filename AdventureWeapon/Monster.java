@@ -5,8 +5,8 @@ public class Monster extends Character {
 
     @Override
     public void attack(Character c) {
-        if (c.getWeapon() != null) {
-            c.takeDamage(c.getWeapon().getDamge());
+        if (getWeapon() != null) {
+            c.takeDamage(getWeapon().getDamge());
         } else {
             c.takeDamage(7);
         }
@@ -24,8 +24,8 @@ public class Monster extends Character {
     @Override
     public String toString() {
         if (super.getCurrentHealth() != 0) {
-            return String.format("%s is a monster with %d HP. He has the weapon %s", getName(), super.getCurrentHealth(), super.getWeapon().toString());
+            return String.format("%s is a monster with %d HP. He has the weapon %s", getName(), getCurrentHealth(), getWeapon().toString());
         }
-        return String.format("%s is a monster and is dead. He has the weapon %s", getName(), super.getWeapon().toString());
+        return String.format("%s is a monster and is dead. He has the weapon %s", getName(), getWeapon().toString());
     }
 }
