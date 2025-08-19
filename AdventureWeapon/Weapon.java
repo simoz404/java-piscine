@@ -19,6 +19,4 @@ public class Weapon {
     public String toString() {
         return String.format("%s deals %d damages", name, damage);
     }
-
-    
 }

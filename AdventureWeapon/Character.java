@@ -7,7 +7,7 @@ public abstract class Character {
     private  final String name;
     private static final  String f = "------------------------------------------";
 
-    private Weapon weapon;
+    private final  Weapon weapon;
     private static  List<Character> allCharacters = new ArrayList<>();
 
     public Character(String name1, int maxh, Weapon w) {
