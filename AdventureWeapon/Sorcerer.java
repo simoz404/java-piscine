@@ -20,7 +20,7 @@ public class Sorcerer extends Character implements Healer{
     public void attack(Character c) {
         heal(this);
         if (getWeapon() != null) {
-            c.takeDamage(getWeapon().getDamge());
+            c.takeDamage(getWeapon().getDamage());
         } else {
             c.takeDamage(10);
         }

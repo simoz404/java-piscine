@@ -11,7 +11,7 @@ public class Weapon {
         return name;
     }
 
-    public int getDamge() {
+    public int getDamage() {
         return damage;
     }
 
