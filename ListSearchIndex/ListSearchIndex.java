@@ -7,13 +7,16 @@ public class ListSearchIndex {
         if (list == null || value == null) {
             return null;
         }
-        return list.lastIndexOf(value);
+
+        int index = list.lastIndexOf(value);
+        return index == -1 ? null : index;
     }
     public static Integer findFirstIndex(List<Integer> list, Integer value) {
         if (list == null || value == null) {
             return null;
         }
-        return list.indexOf(value);
+        int index = list.indexOf(value);
+        return index == -1 ? null : index;
     }
     public static List<Integer> findAllIndexes(List<Integer> list, Integer value) {
         if (list == null || value == null) {
