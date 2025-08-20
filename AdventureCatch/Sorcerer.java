@@ -7,7 +7,7 @@ public class Sorcerer extends Character implements Healer{
     public int getHealCapacity() {
         return healCapacity;
     }
-    
+
     public void heal(Character c) throws DeadCharacterException {
         if (c.getCurrentHealth() == 0) {
             throw new DeadCharacterException(c);
@@ -24,6 +24,11 @@ public class Sorcerer extends Character implements Healer{
     public void attack(Character c) throws DeadCharacterException {
         if (c.getCurrentHealth() == 0) {
             throw new DeadCharacterException(c);
+        }
+        try {
+            
+        } catch (Exception e) {
+            // TODO: handle exception
         }
         heal(this);
         if (getWeapon() != null) {
