@@ -29,7 +29,12 @@ public class FormatDate {
         if (time == null) {
             return null;
         }
-        return String.format("%d:%d:%d.00%d", time.getHour(), time.getMinute(), time.getSecond(), time.getNano());
+        int nano = time.getNano();
+        String s = String.format("%d:%d:%d", time.getHour(), time.getMinute(), time.getSecond());
+        if (nano != 0) {
+            s = s + ".00" + nano;
+        }
+        return s;
     }
 
 }
