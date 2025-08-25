@@ -19,7 +19,7 @@ public class ParseDate {
 
     public static LocalTime parseTimeFormat(String stringDate) {
         DateTimeFormatter format =  DateTimeFormatter.ofPattern("HH 'heures du soir', mm 'minutes et' ss 'secondes'", Locale.FRENCH);
-        LocalTime f = LocalTime.parse(stringDate, format);
+        LocalTime f = LocalTime.parse(stringDate, format).plusHours(12);
         return f;
     }
 
