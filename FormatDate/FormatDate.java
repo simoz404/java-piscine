@@ -11,13 +11,10 @@ public class FormatDate {
             return null;
         }
         DateTimeFormatter mounth = DateTimeFormatter.ofPattern("MMM", Locale.FRENCH);
-        DateTimeFormatter sec = DateTimeFormatter.ofPattern("ss", Locale.FRENCH);
-
         String m = dateTime.format(mounth);
-        String s = dateTime.format(sec);
-
-        return String.format("Le %d %s de l'an %d à %dh%dm et 46s", 
-        dateTime.getDayOfMonth(), m, dateTime.getYear(), dateTime.getHour(), dateTime.getMinute(), s);
+        
+        return String.format("Le %d %s de l'an %d à %dh%dm et %ds", 
+        dateTime.getDayOfMonth(), m, dateTime.getYear(), dateTime.getHour(), dateTime.getMinute(), dateTime.getSecond());
     }
 
     public static String formatSimple(LocalDate date) {
