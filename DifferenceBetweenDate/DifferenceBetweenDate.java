@@ -29,6 +29,8 @@ public class DifferenceBetweenDate {
         if (dateTime1 == null || dateTime2 == null) {
             return null;
         }
-        return ChronoUnit.HOURS.between(dateTime1, dateTime2)*-1;
+
+        Long n = ChronoUnit.HOURS.between(dateTime1, dateTime2)*-1;
+        return n < 0 ? -n : n;
     }
 }
