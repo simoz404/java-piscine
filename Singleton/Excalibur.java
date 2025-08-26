@@ -1,6 +1,6 @@
 public class Excalibur{
     private final String name;
-    private Excalibur instance; 
+    private static  Excalibur INSTANCE; 
 
     private Excalibur(String name) {
         this.name = name;
@@ -8,10 +8,10 @@ public class Excalibur{
     public String getName() {
         return name;
     }
-    public  Excalibur getInstance(String name) {
-        if (instance == null) {
-            instance = new Excalibur(name);
+    public static  Excalibur getInstance() {
+        if (INSTANCE == null) {
+            INSTANCE = new Excalibur("Sword");
         }
-        return instance;
+        return INSTANCE;
     }
 }
