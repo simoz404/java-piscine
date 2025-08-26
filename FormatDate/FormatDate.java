@@ -35,7 +35,6 @@ public class FormatDate {
         if (nano != 0) {
             s = s + ".00" + nano;
         }
-        return s;
+        return s; 
     }
-
 }
