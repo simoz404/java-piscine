@@ -7,4 +7,8 @@ public abstract class RacletteDecorator implements Raclette{
         return raclette.getCalories();
     }
     public abstract String getIngredients();
+    @Override
+    public String toString() {
+        return String.format("%s pour %d calories", getIngredients(), getCalories());
+    }
 }
